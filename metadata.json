@@ -1,0 +1,7 @@
+{
+  "name": "DTU Meal Management System",
+  "description": "An offline-capable student meal tracking system using QR codes for Debre Tabor University.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
